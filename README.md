@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+> The code is provided for historical reference and may contain unpatched
+> or unknown vulnerabilities. It should not be used in production systems.
+
+---
+
 # CIEBAT: Cyber-Informed Engineering (CIE) Tool for Battery Energy Storage System Analysis
 ## Overview
 The Cyber-Informed Engineering Battery Analysis Tool (CIEBAT) was developed in collaboration with the U.S. Department of Energy’s Office of Cybersecurity, Energy Security, and Emergency Response (CESER). This tool is first energy source subcomponent integrated into the [CIEMAT ecosystem](https://github.com/idaholab/CIEMAT) and is developed to enhance the security and resilience of Battery Energy Storage System (BESS) installations by incorporating Cyber-Informed Engineering (CIE) principles into the deployment of BESS systems.
